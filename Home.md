@@ -1,5 +1,4 @@
 Welcome to the libest wiki!
 
-A running server is located at: http://173.39.233.130/
+A running server for testing EST is located at: http://testrfc7030.cisco.com/
 
-(Registered Domain coming soon)
