@@ -30,7 +30,7 @@ Below we outline all our contribution guidelines for libEST:
 * RFC compliance  
     Contributions must not violate or deviate from the EST standard ([RFC7030](http://tools.ietf.org/html/rfc7030)) or any of its future updates.
 * Licensing and Copyright  
-    Contributions must comply with the libEST license. 
+    Contributions must comply with the libEST [license](https://github.com/cisco/libest/commit/13744d5ec288f6dd8407e9a038a0861f855abb8a). 
 
 
 Contributions are very welcome by libEST. We encourage contributors to take the following into consideration:
