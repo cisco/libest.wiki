@@ -6,7 +6,7 @@ Users are welcome to contribute to the project with features and bug fixes. In o
 #Guidelines
 Below we outline all our contribution guidelines for libEST: 
 * Presentation and code quality  
-    Even though it is not documented officially, most of the libEST code is written in a specific way. Contributions should follow the same coding style and quality as the existing libEST code. Contributions that are written in a different style would require more vetting and work from our team and could delay adoption. Examples of the openssl coding style that is similar to libEST’s are here.  Some common examples are:  
+    Even though it is not documented officially, most of the libEST code is written in a specific way. Contributions should follow the same coding style and quality as the existing libEST code. Contributions that are written in a different style would require more vetting and work from our team and could delay adoption. Examples of the openssl coding style that is similar to libEST’s are [here](https://www.openssl.org/policies/codingstyle.html).  Some common examples that need to be followed are:  
   + Indentation Usage
   + C token name definition
   + Use of C and not C++ comments  
