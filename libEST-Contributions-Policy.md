@@ -17,7 +17,7 @@ Below we outline all our contribution guidelines for libEST:
  +   Size  
         New feature contributions must be submitted as individual features, not a collective of features. Bundling multiple new features in one submission would require significant review and create confusion in the vetting process. New features must be submitted individually to allow for proper evaluation.
  +   Maintainability  
-        New features will be evaluated for maintainability. libEST is aimed for multiple applications and vendors. Adding a feature that should not impact potential adopters and should not be too usecase specific to be maintained in the library in the long-run. 
+        New features will be evaluated for maintainability. libEST is aimed for multiple applications and vendors. New features should not impact potential adopters and should not be too use case specific to be maintained in the library in the long-run. 
  +   Platform Portability  
         Changes or new features in libEST must not affect other platforms using the library. 
  +   Unit Tests
