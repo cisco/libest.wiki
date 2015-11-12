@@ -25,7 +25,7 @@ Below we outline all our contribution guidelines for libEST:
 
 * Specificity  
     A contribution should be specific enough to be implemented or adopted. Using generic language about the end-goal can be counter intuitive and time consuming.
-* Security   
+* Security  
     Contributions must not introduce security holes or vulnerabilities to the library.
 * RFC compliance  
     Contributions must not violate or deviate from the EST standard ([RFC7030](http://tools.ietf.org/html/rfc7030)) or any of its future updates.
