@@ -11,7 +11,7 @@ Below we outline all our contribution guidelines for libEST:
   + C token name definition
   + Use of C and not C++ comments  
  
-* Documentation
+* Documentation  
     Contributions should be properly documented. 
 * New features
  +   Size  
