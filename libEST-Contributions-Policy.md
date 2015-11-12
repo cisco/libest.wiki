@@ -1,7 +1,7 @@
 #General
 libEST is an open-source project (that implements the Enrollment over Secure Transport (EST) protocol) hosted by Cisco in GitHub. In the spirit of open-source collaboration Cisco encourages users to clone, use and contribute to this project. Our goal is for the EST protocol to become widely accepted in the industry because it offers a lot of advantages compared to its alternatives. We hope that the community will help build a more robust and useful implementation which will enable faster adoption of the EST protocol.  
 
-Users are welcome to contribute to the project with features and bug fixes. In order to ensure the quality of the code and faster integration in the future releases, below we present our code contribution policy. These guidelines should be followed by project contributors to enable their changes to make it faster into libEST.
+Users are welcome to contribute to the project with features and bug fixes. In order to ensure the quality of the code and faster integration in future releases, below we present our code contribution policy. These guidelines should be followed by project contributors to enable their changes to make it faster into libEST.
 
 #Guidelines
 Below we outline all our contribution guidelines for libEST: 
