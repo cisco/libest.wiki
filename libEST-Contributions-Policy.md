@@ -20,7 +20,7 @@ Below we outline all our contribution guidelines for libEST:
         New features will be evaluated for maintainability. libEST is aimed for multiple applications and vendors. New features should not impact potential adopters and should not be too use case specific to be maintained in the library in the long-run. 
  +   Platform Portability  
         Changes or new features in libEST must not affect other platforms using the library. 
- +   Unit Tests
+ +   Unit Tests  
         New feature code contributions should include unit test coverage through the CUnit framework.
 
 * Specificity  
