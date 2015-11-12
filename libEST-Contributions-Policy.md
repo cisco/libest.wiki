@@ -28,7 +28,7 @@ Below we outline all our contribution guidelines for libEST:
 * Security   
     Contributions must not introduce security holes or vulnerabilities to the library.
 * RFC compliance  
-    Contributions must not violate or deviate from the EST standard (RFC7030) or any of its future updates.
+    Contributions must not violate or deviate from the EST standard ([RFC7030](http://tools.ietf.org/html/rfc7030)) or any of its future updates.
 * Licensing and Copyright  
     Contributions must comply with the libEST license. 
 
